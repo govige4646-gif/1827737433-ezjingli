@@ -1,0 +1,93 @@
+<Experiences><List>
+	<Experience Name="Experiences-fuzhangmen">
+		<DisplayName>太一副掌门</DisplayName>
+		<Desc>你是太一的副掌门，奉命来开设分门，因此携带了大量物资和资源还有8个小弟。</Desc>
+		<Point>5</Point>
+		<NpcSlot>8</NpcSlot>
+		<Gongs>
+			<li>Gong_5_Tu</li>
+			<li>Gong_1_Shui</li>
+			<li>Gong_8_Jin</li>
+			<li>Gong_9_Mu</li>
+			<li>Gong_10_Huo</li>
+			<li>Gong_11_Tu</li>
+			<li>Gong_6_Huo</li>
+			<li>Gong_2_Mu</li>
+			<li>Gong_3_Jin</li>
+			<li>Gong_7_Huo</li>
+		</Gongs>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+		</ModifierDef>	
+		<Items>
+			<li Name= "Item_LunHui_Box1" Count="1"/>
+			<li Name= "Item_LunHui_Box2" Count="1"/>
+			<li Name= "Item_E_FaBaoBox" Count="10"/>
+			<li Name= "Item_E_DanBox" Count="10"/>
+			<li Name= "Item_E_MiJiBox" Count="10"/>
+			<li Name= "Item_E_FuBox" Count="10"/>
+			<li Name= "Item_Cake" Count="800"/>
+			<li Name= "Item_Jerky" Count="800"/>
+			<li Name= "Item_Dan_NoHunger" Count="2000"/>
+			<li Name= "Item_RoughWoodBlock" Count="8000"/>
+			<li Name= "Item_IronBlock" Count="4000"/>
+			<li Name= "Item_MarbleBlock" Count="4000"/>
+			<li Name= "Item_SilverBlock" Count="1000"/>
+			<li Name= "Item_CopperBlock" Count="1000"/>
+		</Items>
+	</Experience>
+	<Experience Name="Experiences-xijiayi">
+		<DisplayName>喜加一</DisplayName>
+		<Desc>获得额外“1”点经历</Desc>
+		<Point>-1</Point>	
+	</Experience>
+	<Experience Name="Experiences-xijiaer">
+		<DisplayName>喜加二</DisplayName>
+		<Desc>获得额外“2”点经历</Desc>
+		<Point>-2</Point>	
+	</Experience>
+	<Experience Name="Experiences-xijiasan">
+		<DisplayName>喜加三</DisplayName>
+		<Desc>获得额外“3”点经历</Desc>
+		<Point>-3</Point>	
+	</Experience>
+	<Experience Name="Experiences-xijiawu">
+		<DisplayName>喜加五</DisplayName>
+		<Desc>获得额外“5”点经历</Desc>
+		<Point>-5</Point>	
+	</Experience>
+	<Experience Name="Experiences-xijiashi">
+		<DisplayName>喜加十</DisplayName>
+		<Desc>获得额外“8”点经历</Desc>
+		<Point>-8</Point>	
+	</Experience>
+	<Experience Name="Experiences-xijiaman">
+		<DisplayName>喜加满</DisplayName>
+		<Desc>获得额外“30”点经历</Desc>
+		<Point>-30</Point>	
+	</Experience>
+	<Experience Name="Experiences-kuailairen">
+		<DisplayName>快来人</DisplayName>
+		<Desc>由于你独特的魅力，在太一门时你收了三个小弟\n\n\n[size=10]初始[color=#D06508]弟子栏位[/color]增加3！[/size]</Desc>
+		<Point>1</Point>
+		<NpcSlot>3</NpcSlot>	
+	</Experience>
+	<Experience Name="Experiences-sidatianwang">
+		<DisplayName>四大天王</DisplayName>
+		<Desc>在太一门时你收了四个天赋异禀的小弟\n\n\n[size=10]初始[color=#D06508]弟子栏位[/color]增加4！[/size]</Desc>
+		<Point>1</Point>
+		<NpcSlot>4</NpcSlot>	
+	</Experience>
+	<Experience Name="Experiences-liuxiaolingtong">
+		<DisplayName>六老师</DisplayName>
+		<Desc>在太一门时，你以弘扬六学经典为己任，收获了六个小弟\n\n\n[size=10]初始[color=#D06508]弟子栏位[/color]增加6！[/size]</Desc>
+		<Point>1</Point>
+		<NpcSlot>6</NpcSlot>	
+	</Experience>
+	<Experience Name="Experiences-shuji">
+		<DisplayName>执法堂主</DisplayName>
+		<Desc>你是太一门的执法堂主，在太一门覆灭时，你正在外执行任务\n\n\n[size=10]初始[color=#D06508]弟子栏位[/color]增加9！[/size]</Desc>
+		<Point>1</Point>
+		<NpcSlot>9</NpcSlot>	
+	</Experience>
+</List></Experiences>
